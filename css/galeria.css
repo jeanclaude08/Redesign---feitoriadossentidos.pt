@@ -305,6 +305,7 @@ body {
 }
 
 .gallery .close {
+    display: none;
     position: absolute;
     top: 9px;
     right: 15px;
