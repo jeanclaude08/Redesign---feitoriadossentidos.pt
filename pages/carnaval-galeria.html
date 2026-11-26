@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carnaval - Galeria</title>
+
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="/img/favicon.webp" type="image/x-icon">
+    <!-- .Favicon -->
+
+    <!-- Font IBM Plex Serif - Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&display=swap"
+        rel="stylesheet">
+    <!-- .Font IBM Plex Serif - Google Fonts -->
+
+    <!-- CSS Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <!-- .CSS Bootstrap -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- CSS Personalizado -->
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/css/galeria.css">
+    <!-- .CSS Personalizado -->
+</head>
+
+<body class="container">
+    <h1 style="text-align: center;" class="mt-5 mb-3">CARNAVAL - GALERIA</h1>
+    <p>Na Feitoria dos Sentidos, o <strong>Carnaval</strong> foi celebrado com cor, alegria e muita animação.</p>
+    <p>Uma noite onde a boa disposição tomou conta da sala e cada detalhe ajudou a criar um ambiente festivo,
+        descontraído e cheio de energia.</p>
+    <p>Nesta galeria reunimos alguns dos melhores momentos desta celebração: os disfarces criativos, os sorrisos
+        espontâneos, os brindes entre amigos e a atmosfera vibrante que marcou esta data tão especial.</p>
+    <div class="gallery" unique-script-id="w-w-dm-id">
+        <div class="responsive-container-block bigContainer">
+            <div class="responsive-container-block Container" id="carnaval-gallery"></div>
+        </div>
+    </div>
+    <script>
+        const carnavalImages = [
+            "img_0695.jpg", "img_0697.jpg", "img_0704.jpg", "img_0706.jpg",
+            "img_0708.jpg", "img_0715.jpg", "img_0716.jpg", "img_0731.jpg",
+            "img_0746.jpg", "img_0751.jpg", "img_0784.jpg", "img_0796.jpg",
+            "img_0814.jpg", "img_0827.jpg", "img_0856.jpg", "img_0859.jpg",
+            "img_0882.jpg", "img_0894.jpg", "img_0986.jpg", "img_1041.jpg",
+            "img_1065.jpg", "img_1121.jpg", "img_1124.jpg"
+        ];
+        const gallery = document.getElementById("carnaval-gallery");
+
+        carnavalImages.forEach((image) => {
+            const imagePath = `/img/carnaval/${image}`;
+            const project = document.createElement("div");
+            project.className = "project";
+            const thumbnail = document.createElement("img");
+            thumbnail.className = "smallImage";
+            thumbnail.src = imagePath;
+            thumbnail.alt = "Fotografia do Carnaval na Feitoria dos Sentidos";
+            project.appendChild(thumbnail);
+            gallery.appendChild(project);
+        });
+    </script>
+
+    <!-- Voltar ao Início -->
+    <a id="up" href="/index.html" aria-label="Voltar ao inicio da página"><i
+            class="bi bi-arrow-left-circle-fill fs-1"></i></a>
+    <!-- .Voltar ao Início -->
+
+    <!-- JavaScript Bootstrap -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous">
+        </script>
+    <!-- .JavaScript Bootstrap -->
+
+    <!-- RODAPÉ -->
+    <!-- py: p = padding; y = classes para top e bottom // mt: m = margin; t = classes para margin-top ou padding-top -->
+    <footer id="rodape" class="py-2 mt-5">
+        <div class="container text-light text-center">
+            <p class="display-6 mb-3">Feitoria dos Sentidos</p>
+            <small class="text-white-50">&copy; Made by a <a href="https://www.linkedin.com/in/jeanclaude0808/"
+                    target="_blank" class="text-white-50">Jean-Claude</a>. Todos os direitos reservados.</small>
+        </div>
+    </footer>
+    <!-- .RODAPÉ -->
+</body>
+
+</html>
