@@ -268,8 +268,8 @@ a.nav-link:hover {
 }
 
 /* Midia do divider das imagens */
-@media (max-width: 768) {
-    #iamgens-divider img {
+@media (max-width: 700px) {
+    #imagens-divider img {
         height: 250px;
     }
 }
@@ -285,7 +285,7 @@ a.nav-link:hover {
     border: 3px solid var(--cor-destaque);
 }
 
-@media (max-width: 768px){
+@media (max-width: 700px){
     #galeria .carousel-item img {
         height: 280px;
     }
